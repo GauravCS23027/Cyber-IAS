@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Target - Login Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="login-body">
+    <div class="login-split">
+        <div class="login-branding">
+            <i data-lucide="shield-alert" class="brand-logo"></i>
+            <h1>Global Secure Network</h1>
+            <p>Classified Intranet Access Node</p>
+            <div class="system-warnings">
+                <p><i data-lucide="alert-triangle"></i> UNAUTHORIZED ACCESS IS PROHIBITED</p>
+                <p><i data-lucide="eye"></i> ALL ACTIVITIES ARE MONITORED AND LOGGED</p>
+            </div>
+        </div>
+        <div class="login-form-area">
+            <div class="login-container glass-panel">
+                <i data-lucide="server" class="login-icon text-primary"></i>
+                <h2>Intranet Auth</h2>
+                <p>Provide valid credentials to proceed.</p>
+                <form id="login-form">
+                    <div class="input-group">
+                        <label>Identification (Username)</label>
+                        <input type="text" id="username" placeholder="e.g. admin" required autocomplete="off">
+                    </div>
+                    <div class="input-group">
+                        <label>Security Key (Password)</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <button type="submit" class="action-btn outline btn-block">Authenticate</button>
+                </form>
+                <p id="login-message" class="text-danger hidden" style="margin-top: 15px;"></p>
+            </div>
+            
+            <div class="helper-box glass-panel">
+                <i data-lucide="info"></i>
+                <span>Tip: Try failing to login to trigger the Dashboard! (Admin / password123 to succeed)</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Project Footer Details -->
+    <footer class="standard-footer" style="position: absolute; bottom: 0; width: 100%;">
+        <div class="footer-left">
+            <span style="font-weight: 600; color: var(--primary);">A26 Team Project</span> <span style="color: var(--border);">|</span> Topic ID: T060
+            <span class="text-secondary">A Cyber Incident Alert and Reporting System</span>
+        </div>
+        <div class="footer-center">
+            Piyush Sunil Gomkar (CS23023) &bull; Gaurav Gautam Bhange (CS23027)
+            <span class="text-secondary">Section A &bull; Group 26</span>
+        </div>
+        <div class="footer-right text-secondary">
+            
+        </div>
+    </footer>
+    <script src="login.js"></script>
+</body>
+</html>
